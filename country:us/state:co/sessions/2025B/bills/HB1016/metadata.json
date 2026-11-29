@@ -1,0 +1,144 @@
+{
+  "legislative_session": "2025B",
+  "identifier": "HB 1016",
+  "title": "Spending Reduction Procedures",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "State Revenue & Budget"
+  ],
+  "abstracts": [
+    {
+      "note": "summary",
+      "abstract": "Under existing law, the governor is permitted to, by executive order, suspend or discontinue the functions or services of state government for 3 months when there are not sufficient revenues available to carry on the functions of the state government. The governor may extend the executive order every 3 months. The bill requires the governor to formulate a spending reduction plan (discretionary spending reduction plan) if the governor extends the initial executive order. The governor and the office of state planning and budgeting (OSPB) shall present the discretionary spending reduction plan to the joint budget committee (JBC) at a JBC meeting and consult with the JBC about the plan. The heads of departments included in the discretionary spending reduction plan shall be available at the JBC meeting to respond to questions from the JBC.Under existing law, the governor is required to formulate and implement a plan to reduce general fund expenditures (required spending reduction plan) when the governor's regular quarterly revenue estimate indicates that appropriations from the general fund then in effect will result in either using more than one-half of the required amount of general fund reserve (reserve) or the balance of the reserve dropping to below $1 billion. In addition to the regular quarterly revenue estimate trigger, the bill adds as a required spending reduction trigger for the governor that an interim revenue estimate prepared by the governor indicates the same. The bill requires the governor and OSPB to present a required spending reduction plan to the JBC at a JBC meeting and consult with the JBC about the required spending reduction plan before implementing the plan. The heads of departments included in the required spending reduction plan shall be available at the JBC meeting to respond to questions from the JBC.The bill requires the director of OSPB and the chief economist of the legislative council staff to present to the JBC any interim revenue estimates made by their respective agencies.(Note: This summary applies to this bill as introduced.)"
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [],
+  "actions": [
+    {
+      "description": "House Committee on Appropriations Postpone Indefinitely",
+      "date": "2025-08-22",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [
+        {
+          "name": "Appropriations",
+          "entity_type": "organization",
+          "organization_id": null
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:19:54Z"
+      }
+    },
+    {
+      "description": "Introduced In House - Assigned to Appropriations",
+      "date": "2025-08-21",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "introduction"
+      ],
+      "related_entities": [
+        {
+          "name": "Appropriations",
+          "entity_type": "organization",
+          "organization_id": null
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:19:54Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "R. Taggart",
+      "classification": "sponsor",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \" R. Taggart\"}",
+      "organization_id": null
+    },
+    {
+      "name": "B. Kirkmeyer",
+      "classification": "sponsor",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \" B. Kirkmeyer\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Introduced",
+      "links": [
+        {
+          "url": "https://s3.us-west-2.amazonaws.com/beta.leg.colorado.gov/7d05ea70c83b289943a268baebd3b173",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://s3.us-west-2.amazonaws.com/beta.leg.colorado.gov/bc7c5bb89512c20737d112e1ce605dc5",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2025-08-21",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Committee Report for Appropriations on 08/22/2025",
+      "links": [
+        {
+          "url": "https://s3.us-west-2.amazonaws.com/beta.leg.colorado.gov/1553ad4b30fe2d89786c4c4cdd145a01",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": "committee-report"
+    },
+    {
+      "note": "Fiscal Note 2",
+      "links": [
+        {
+          "url": "https://s3.us-west-2.amazonaws.com/beta.leg.colorado.gov/4330cd468c59e066c9f34a1c796aca58",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2025-09-10",
+      "classification": "fiscal-note"
+    },
+    {
+      "note": "Fiscal Note 1",
+      "links": [
+        {
+          "url": "https://s3.us-west-2.amazonaws.com/beta.leg.colorado.gov/c9f3b1d2dd661a35c24bbc3257e10fd9",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2025-08-21",
+      "classification": "fiscal-note"
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://leg.colorado.gov/bills/HB25B-1016",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:co/government",
+    "name": "Colorado",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:co"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T10:19:54Z"
+  }
+}
